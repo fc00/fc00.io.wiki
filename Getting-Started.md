@@ -9,11 +9,12 @@
 ## Example use cases
 
 * setting up cjdns with autopeering on a Local Area Network (LAN)
-* 
+* connecting to peers over UDP
+* configuring your device to accept inbound peers
+  - what to do if you're behind Network Address Translation (NAT)
 
 ## Once it's running
 
 * connecting to irc.fc00.io
 * setting up a webserver accessible over the mesh
 * connecting to IPFS bootstrap nodes on the mesh
-
