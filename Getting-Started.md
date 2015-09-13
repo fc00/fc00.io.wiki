@@ -1,6 +1,11 @@
 > this is a draft of what should eventually be on our website, or at least in the surrounding documentation
 
+## What's cjdns?
+* https://www.youtube.com/watch?v=QDdwDKNWqFI
+
 ## Installing cjdns
+* Arch: pacman -s cjdns
+* Everyone else: git clone, etc, etc.
 
 ## Installing CLI tools for cjdns
 
