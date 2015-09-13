@@ -1,0 +1,19 @@
+> this is a draft of what should eventually be on our website, or at least in the surrounding documentation
+
+## Installing cjdns
+
+## Installing CLI tools for cjdns
+
+* cjdcmd-ng install
+
+## Example use cases
+
+* setting up cjdns with autopeering on a Local Area Network (LAN)
+* 
+
+## Once it's running
+
+* connecting to irc.fc00.io
+* setting up a webserver accessible over the mesh
+* connecting to IPFS bootstrap nodes on the mesh
+
