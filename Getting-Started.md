@@ -7,6 +7,13 @@
 * Arch: pacman -s cjdns
 * Everyone else: git clone, etc, etc.
 
+## Verify how well it works
+
+* ping a well known address
+  - `ping6 check.fc00.io`
+* try to view hyperboria-only websites in your browser
+  - debug for firefox/chrome/etc
+
 ## Installing CLI tools for cjdns
 
 * cjdcmd-ng install
@@ -22,4 +29,5 @@
 
 * connecting to irc.fc00.io
 * setting up a webserver accessible over the mesh
+  - serving a nodeinfo.json record
 * connecting to IPFS bootstrap nodes on the mesh
